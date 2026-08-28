@@ -1,0 +1,75 @@
+import { StoreReview } from '../types';
+
+export const INITIAL_REVIEWS: StoreReview[] = [
+  {
+    id: 'rev-1',
+    author: 'Deepak Kapdey',
+    rating: 5,
+    date: '2 weeks ago',
+    comment: 'Good quality product and excellent service. Purchased a 28" hard trolley bag for my flight travel from Raipur airport. The wheels are super smooth and build quality is top notch!',
+    verifiedBuyer: true,
+    productBought: 'Royale Stealth 360° Polycarbonate Trolley Suitcase (28")',
+  },
+  {
+    id: 'rev-2',
+    author: 'Deepak Motwani',
+    rating: 5,
+    date: '1 month ago',
+    comment: "Good collection of bags and men's wallet. Found an authentic hunter leather wallet that I couldn't find anywhere else in Circular Market. Very reasonable pricing.",
+    verifiedBuyer: true,
+    productBought: 'Executive Hunter Genuine Leather RFID Bi-Fold Wallet',
+  },
+  {
+    id: 'rev-3',
+    author: 'Jaya Motwani',
+    rating: 5,
+    date: '3 weeks ago',
+    comment: 'Best quality bags at low price MUST VISIT. Loved the ladies purse collection and handbags. The staff at Power House store is very polite and helpful.',
+    verifiedBuyer: true,
+    productBought: 'Vogue Luxe Minimalist Structured Shoulder Handbag',
+  },
+  {
+    id: 'rev-4',
+    author: 'Rakesh Sahu',
+    rating: 4.5,
+    date: '1 month ago',
+    comment: 'Best bag shop in Bhilai Chhattisgarh. Got a waterproof laptop backpack for my engineering classes at BIT Durg. Delivered on the same day in Bhilai sector area!',
+    verifiedBuyer: true,
+    productBought: 'CyberShield Waterproof Anti-Theft 15.6" Laptop Backpack',
+  },
+  {
+    id: 'rev-5',
+    author: 'Pooja Tiwari',
+    rating: 5,
+    date: '2 months ago',
+    comment: 'Ordered a party clutch purse and handbag set. Looks so luxurious in the monochrome whitish black design. Genuine Annu Bag House store guarantee!',
+    verifiedBuyer: true,
+    productBought: 'Nocturne Metallic Clutch Purse with Chain Strap',
+  },
+  {
+    id: 'rev-6',
+    author: 'Amit Verma',
+    rating: 4.8,
+    date: '2 months ago',
+    comment: 'Trolley bag set with TSA lock is superb. Checked all stores across Power house and Circular market, Annu Bag House gave the best discount and warranty card.',
+    verifiedBuyer: true,
+    productBought: 'AeroLite Cabin 20" Quick-Access Trolley Bag',
+  }
+];
+
+export const STORE_METADATA = {
+  name: 'Annu bag house',
+  rating: 4.65,
+  totalReviewsCount: 465,
+  category: 'Bag shop in Chhattisgarh',
+  address: 'Power house, Circular market, Bhilai, Chhattisgarh 491001',
+  phone: '088894 41313',
+  displayPhone: '+91 88894 41313',
+  hours: 'Open · Closes 10 pm',
+  tagline: 'All types of bag trolley bag, hand bags, ladies purse and many more',
+  pincode: '491001',
+  city: 'Bhilai',
+  state: 'Chhattisgarh',
+  establishedYear: '2012',
+  mapCoordinates: { lat: 21.1938, lng: 81.3832 },
+};

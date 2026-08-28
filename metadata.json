@@ -1,0 +1,7 @@
+{
+  "name": "Annu Bag House - Premium Bags & Luggage Bhilai",
+  "description": "Official e-commerce store for Annu Bag House in Power House, Bhilai, Chhattisgarh. Shop trolley bags, luxury handbags, ladies purses, men's wallets, and backpacks with secure checkout and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
